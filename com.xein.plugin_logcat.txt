@@ -1,0 +1,172 @@
+--------- beginning of main
+09-04 12:30:32.009 23629 23629 I libc    : SetHeapTaggingLevel: tag level set to 0
+09-04 12:30:32.018 23629 23629 I in.plugin:blac: Late-enabling -Xcheck:jni
+09-04 12:30:32.050 23629 23629 I in.plugin:blac: Using CollectorTypeCC GC.
+09-04 12:30:32.067 23629 23629 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-04 12:30:32.077 23629 23629 I MessageMonitor: Load libmiui_runtime
+09-04 12:30:32.106 23629 23629 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10401; state: DISABLED
+09-04 12:30:32.130 23629 23629 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+09-04 12:30:32.478 23629 23629 D nativeloader: Configuring clns-4 for other apk /data/app/~~DOGUOHb0NCtSvUIZRWZVPA==/com.xein.plugin-v5zJPR2lrjH0gcU4U_IRlQ==/base.apk. target_sdk_version=28, uses_libraries=, library_path=/data/app/~~DOGUOHb0NCtSvUIZRWZVPA==/com.xein.plugin-v5zJPR2lrjH0gcU4U_IRlQ==/lib/arm64:/data/app/~~DOGUOHb0NCtSvUIZRWZVPA==/com.xein.plugin-v5zJPR2lrjH0gcU4U_IRlQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.xein.plugin
+09-04 12:30:32.478 23629 23629 D nativeloader: Extending system_exposed_libraries: libcamera_algoup_jni.xiaomi.so:libcamera_mianode_jni.xiaomi.so:libvraudio_client.qti.so:libbinauralrenderer_wrapper.qti.so:libhoaeffects.qti.so:libQOC.qti.so:libupdateprof.qti.so:libthermalclient.qti.so:libQOC.qti.so:libdiag_system.qti.so:libqape.qti.so:libqesdk_ndk_platform.qti.so:liblistenjni.qti.so
+09-04 12:30:32.490 23629 23629 I Perf    : Connecting to perf service.
+09-04 12:30:32.496 23629 23629 V GraphicsEnvironment: ANGLE Developer option for 'com.xein.plugin' set to: 'default'
+09-04 12:30:32.497 23629 23629 V GraphicsEnvironment: Updatable production driver is not supported on the device.
+--------- beginning of system
+09-04 12:30:32.503 23629 23629 I ForceDarkHelperStubImpl: initialize for com.xein.plugin , ForceDarkOrigin
+09-04 12:30:32.506 23629 23629 D nativeloader: Load libforcedarkimpl.so using system ns (caller=/system/framework/miui-framework.jar): ok
+09-04 12:30:32.507 23629 23629 D OpenGLRenderer: JNI_OnLoad success
+09-04 12:30:32.507 23629 23629 I MiuiForceDarkConfig: setConfig density:2.156250, mainRule:0, secondaryRule:0, tertiaryRule:0
+09-04 12:30:32.509 23629 23629 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: true
+09-04 12:30:32.511 23629 23629 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: true
+09-04 12:30:32.602 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.ISystemUpdateProxy@66f09d4
+09-04 12:30:32.604 23629 23629 D HookManager: hook error: top.niunaijun.blackbox.fake.service.ISystemUpdateProxy@66f09d4
+09-04 12:30:32.604 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IStorageManagerProxy@b41cac3
+09-04 12:30:32.610 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.ITelephonyRegistryProxy@71291ca
+09-04 12:30:32.620 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IUserManagerProxy@4222417
+09-04 12:30:32.629 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IMediaSessionManagerProxy@36aa870
+09-04 12:30:32.633 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAlarmManagerProxy@be439a5
+09-04 12:30:32.636 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IContextHubServiceProxy@b07bb46
+09-04 12:30:32.639 23629 23629 D HookManager: hook error: top.niunaijun.blackbox.fake.service.IContextHubServiceProxy@b07bb46
+09-04 12:30:32.639 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IWindowManagerProxy@230f85d
+09-04 12:30:32.647 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IShortcutManagerProxy@46963cc
+09-04 12:30:32.651 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.ILauncherAppsProxy@624be91
+09-04 12:30:32.654 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IActivityClientProxy@e35c782
+09-04 12:30:32.662 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IJobServiceProxy@1ba6d0b
+09-04 12:30:32.665 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IPackageManagerProxy@2acaa94
+09-04 12:30:32.680 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.context.ContentServiceStub@3feb3df
+09-04 12:30:32.684 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.context.RestrictionsManagerStub@8312b18
+09-04 12:30:32.688 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAccountManagerProxy@7989bad
+09-04 12:30:32.712 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.BuildProxy@f9d572e
+09-04 12:30:32.716 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.HCallbackProxy@ebe9365
+09-04 12:30:32.720 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAppOpsManagerProxy@518a48
+09-04 12:30:32.734 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.ITelephonyManagerProxy@9026e63
+09-04 12:30:32.753 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IVpnManagerProxy@f8dbc8c
+09-04 12:30:32.770 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IFingerprintManagerProxy@d8f75b7
+09-04 12:30:32.778 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IActivityTaskManagerProxy@70c1b90
+09-04 12:30:32.796 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IPhoneSubInfoProxy@3a99ccb
+09-04 12:30:32.801 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IGraphicsStatsProxy@c341766
+09-04 12:30:32.802 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAccessibilityManagerProxy@333aa7
+09-04 12:30:32.808 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IMediaRouterServiceProxy@d44ad3e
+09-04 12:30:32.814 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IPowerManagerProxy@5bf4ebb
+09-04 12:30:32.819 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IDeviceIdentifiersPolicyProxy@6fff184
+09-04 12:30:32.823 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IDevicePolicyManagerProxy@4984369
+09-04 12:30:32.840 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IWifiManagerProxy@f12efa
+09-04 12:30:32.854 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IWifiScannerProxy@5931887
+09-04 12:30:32.855 23629 23629 D HookManager: hook error: top.niunaijun.blackbox.fake.service.IWifiScannerProxy@5931887
+09-04 12:30:32.855 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IDisplayManagerProxy@84c3b4
+09-04 12:30:32.858 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IStorageStatsManagerProxy@cfc917f
+09-04 12:30:32.863 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.libcore.OsStub@4a3fa38
+09-04 12:30:32.870 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAppWidgetManagerProxy@80d3177
+09-04 12:30:32.874 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.INotificationManagerProxy@78fd850
+09-04 12:30:32.883 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IPersistentDataBlockServiceProxy@7029a26
+09-04 12:30:32.887 23629 23629 D HookManager: hook error: top.niunaijun.blackbox.fake.service.IPersistentDataBlockServiceProxy@7029a26
+09-04 12:30:32.887 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IActivityManagerProxy@99d0cbd
+09-04 12:30:32.903 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IPermissionManagerProxy@588c7fe
+09-04 12:30:32.907 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.INetworkManagementServiceProxy@83fae7b
+09-04 12:30:32.912 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IConnectivityManagerProxy@244c244
+09-04 12:30:32.919 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.ILocationManagerProxy@7740129
+09-04 12:30:32.933 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.delegate.AppInstrumentation@26b65ba
+09-04 12:30:32.934 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAutofillManagerProxy@8952c6b
+09-04 12:30:32.938 23629 23629 D HookManager: hook: top.niunaijun.blackbox.fake.service.IVibratorServiceProxy@55a2386
+09-04 12:30:33.006 23629 23629 D ActivityThread: Loading provider com.xein.plugin.blackbox.SystemCallProvider: top.niunaijun.blackbox.core.system.SystemCallProvider
+09-04 12:30:33.007 23629 23629 D SystemCallProvider: call: VM, Bundle[{_B_|_server_name_=package_manager}]
+09-04 12:30:33.007 23629 23629 D BlackBoxCore: getService: package_manager, top.niunaijun.blackbox.core.system.pm.BPackageManagerService@3caae0c
+09-04 12:30:33.026 23629 23643 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=88]
+09-04 12:30:33.028 23595 23595 D BlackBoxCore: getService: activity_manager, android.os.BinderProxy@f8b4c55
+09-04 12:30:33.030 23629 23643 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=76]
+09-04 12:30:33.031 23595 23595 D BlackBoxCore: getService: job_manager, android.os.BinderProxy@e4f966a
+09-04 12:30:33.031 23629 23643 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+09-04 12:30:33.033 23595 23595 D BlackBoxCore: getService: package_manager, android.os.BinderProxy@7b3875b
+09-04 12:30:33.033 23629 23643 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+09-04 12:30:33.034 23595 23595 D BlackBoxCore: getService: storage_manager, android.os.BinderProxy@6108bf8
+09-04 12:30:33.035 23629 23643 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=80]
+09-04 12:30:33.036 23595 23595 D BlackBoxCore: getService: user_manager, android.os.BinderProxy@98158d1
+09-04 12:30:33.037 23629 23643 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+09-04 12:30:33.038 23595 23595 D BlackBoxCore: getService: xposed_manager, android.os.BinderProxy@7c8af36
+09-04 12:30:33.038 23629 23643 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+09-04 12:30:33.039 23595 23595 D BlackBoxCore: getService: account_manager, android.os.BinderProxy@f993e37
+09-04 12:30:33.040 23629 23645 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=88]
+09-04 12:30:33.041 23595 23595 D BlackBoxCore: getService: location_manager, android.os.BinderProxy@abe6fa4
+09-04 12:30:33.042 23629 23643 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=96]
+09-04 12:30:33.043 23595 23595 D BlackBoxCore: getService: notification_manager, android.os.BinderProxy@5f1b10d
+09-04 12:30:33.055 23595 23595 W Looper  : PerfMonitor longMsg : seq=3 plan=12:30:31.291 late=3ms wall=1751ms running=563ms runnable=21ms io=40ms h=android.app.ActivityThread$H w=110 procState=-1
+09-04 12:30:33.110 23595 23595 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+09-04 12:30:33.150 23595 23595 D ViewScrollStubImpl: the value of mScrollFrictionRes is: 0.015
+09-04 12:30:33.176 23595 23595 D MiuiMultiWindowUtils: freeform resolution args raw data:{  "zizhan":{    "freeform_args": {      "inner":{        "vertical_portrait":{"aspect_ratio":0.626, "original_ratio":0.5643,"original_scale":0.74,"top_margin":0.168,"left_margin":0.484},        "horizontal_portrait":{"aspect_ratio":0.626, "original_ratio":0.5643,"original_scale":0.74,"top_margin":0.1222,"left_margin":0.59745},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.604,"top_margin":0.2596,"left_margin":0.2624},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.604,"top_margin":0.213,"left_margin":0.3758}      },      "outer":{        "vertical_portrait":{"aspect_ratio":0.626, "original_ratio":1,"original_scale":0.74,"top_margin":0.0753,"left_margin":-1},        "horizontal_portrait":{"aspect_ratio":0.626, "original_ratio":1,"original_scale":0.5756,"top_margin":-1,"left_margin":0.0753},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":0.6847,"original_scale":0.587,"top_margin":0.0753,"left_margin":-1},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":0.6847,"original_scale":0.587,"top_margin":-1,"left_margin":0.0753}}    },    "mini_freeform_args":{      "inner":{        "vertical_portrait":{"aspect_ratio":0.626, "original_ratio":0.147},        "horizontal_portrait":{"aspect_ratio":0.626, "original_ratio":0.147},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":0.165},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":0.165}      },      "outer":{        "vertical_portrait":{"aspect_ratio":0.626, "original_ratio":0.26},        "horizontal_portrait":{"aspect_ratio":0.626, "original_ratio":0.26},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":0.293},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":0.293}}    }  },  "wide_default":{    "freeform_args": {        "vertical_portrait":{"aspect_ratio":0.625, "original_ratio":0.58,"original_scale":0.7574,"top_margin":0.125,"left_margin":-1},        "horizontal_portrait":{"aspect_ratio":0.625, "original_ratio":0.58,"original_scale":0.7574,"top_margin":-1,"left_margin":0.0714},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.5153,"top_margin":0.125,"left_margin":-1},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.5153,"top_margin":-1,"left_margin":0.0714}    },    "mini_freeform_args":{        "vertical_portrait":{"aspect_ratio":0.5625, "original_ratio":0.144},        "horizontal_portrait":{"aspect_ratio":0.5625, "original_ratio":0.144},        "vertical_landscape":{"aspect_ratio":-1, "original_ratio":0.144},        "horizontal_landscape":{"aspect_ratio":-1, "original_ratio":0.144}    }  },  "narrow_default": {    "freeform_args": {        "vertical_portrait":{"aspect_ratio":0.5625, "original_ratio":1,"original_scale":0.7182,"top_margin":0.142,"left_margin":-1},        "horizontal_portrait":{"aspect_ratio":0.8, "original_ratio":1,"original_scale":0.7182,"top_margin":-1,"left_margin":0.05},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":0.6545,"original_scale":0.4473,"top_margin":0.142,"left_margin":-1},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":0.6545,"original_scale":0.4473,"top_margin":-1,"left_margin":0.05}    },    "mini_freeform_args":{        "vertical_portrait":{"aspect_ratio":0.5625, "original_ratio":0.3},        "horizontal_portrait":{"aspect_ratio":0.5625, "original_ratio":0.3},        "vertical_landscape":{"aspect_ratio":1.7778, "original_ratio":0.3},        "horizontal_landscape":{"aspect_ratio":1.7778, "original_ratio":0.3}    }  },  "regular_default": {    "freeform_args": {      "vertical_portrait":{"aspect_ratio":0.625, "original_ratio":1,"original_scale":0.7,"top_margin":0.109,"left_margin":-1},      "horizontal_portrait":{"aspect_ratio":0.6667, "original_ratio":1,"original_scale":0.6102,"top_margin":-1,"left_margin":0.026},      "vertical_landscape":{"aspect_ratio
+09-04 12:30:33.184 23595 23595 W System.err: org.json.JSONException: No value for surya
+09-04 12:30:33.194 23595 23595 W System.err: 	at org.json.JSONObject.get(JSONObject.java:398)
+09-04 12:30:33.194 23595 23595 W System.err: 	at org.json.JSONObject.getJSONObject(JSONObject.java:618)
+09-04 12:30:33.194 23595 23595 W System.err: 	at android.util.MiuiMultiWindowUtils.initFreeFormResolutionArgsOfDevice(MiuiMultiWindowUtils.java:1433)
+09-04 12:30:33.194 23595 23595 W System.err: 	at android.util.MiuiMultiWindowUtils.initFreeFormResolutionArgs(MiuiMultiWindowUtils.java:1427)
+09-04 12:30:33.195 23595 23595 W System.err: 	at android.util.MiuiMultiWindowUtils.<clinit>(MiuiMultiWindowUtils.java:209)
+09-04 12:30:33.195 23595 23595 W System.err: 	at com.android.internal.policy.DecorViewMultiWinStubImpl.<init>(DecorViewMultiWinStubImpl.java:19)
+09-04 12:30:33.195 23595 23595 W System.err: 	at com.android.internal.policy.DecorViewMultiWinStubImpl$Provider$SINGLETON.<clinit>(DecorViewMultiWinStubImpl$Provider.java:21)
+09-04 12:30:33.195 23595 23595 W System.err: 	at com.android.internal.policy.DecorViewMultiWinStubImpl$Provider.provideSingleton(DecorViewMultiWinStubImpl$Provider.java:10)
+09-04 12:30:33.195 23595 23595 W System.err: 	at com.android.internal.policy.DecorViewMultiWinStubImpl$Provider.provideSingleton(DecorViewMultiWinStubImpl$Provider.java:8)
+09-04 12:30:33.195 23595 23595 W System.err: 	at com.miui.base.MiuiStubRegistry.get(MiuiStubRegistry.java:129)
+09-04 12:30:33.195 23595 23595 W System.err: 	at com.miui.base.MiuiStubRegistry.get(MiuiStubRegistry.java:123)
+09-04 12:30:33.195 23595 23595 W System.err: 	at com.miui.base.MiuiStubUtil.getInstance(MiuiStubUtil.java:46)
+09-04 12:30:33.195 23595 23595 W System.err: 	at com.miui.base.MiuiStubUtil.getImpl(MiuiStubUtil.java:30)
+09-04 12:30:33.195 23595 23595 W System.err: 	at com.android.internal.policy.DecorViewMultiWinStub$SingletonHolder.<clinit>(DecorViewMultiWinStub.java:11)
+09-04 12:30:33.195 23595 23595 W System.err: 	at com.android.internal.policy.DecorViewMultiWinStub.newInstance(DecorViewMultiWinStub.java:16)
+09-04 12:30:33.196 23595 23595 W System.err: 	at com.android.internal.policy.DecorView.<init>(DecorView.java:335)
+09-04 12:30:33.196 23595 23595 W System.err: 	at com.android.internal.policy.PhoneWindow.generateDecor(PhoneWindow.java:2380)
+09-04 12:30:33.196 23595 23595 W System.err: 	at com.android.internal.policy.PhoneWindow.installDecor(PhoneWindow.java:2760)
+09-04 12:30:33.196 23595 23595 W System.err: 	at com.android.internal.policy.PhoneWindow.getDecorView(PhoneWindow.java:2140)
+09-04 12:30:33.196 23595 23595 W System.err: 	at com.xein.plugin.utils.ActivityCompat.setNavBar(ActivityCompat.java:81)
+09-04 12:30:33.196 23595 23595 W System.err: 	at com.xein.plugin.utils.ActivityCompat.onCreate(ActivityCompat.java:71)
+09-04 12:30:33.196 23595 23595 W System.err: 	at com.xein.plugin.activity.SplashActivity.onCreate(SplashActivity.java:39)
+09-04 12:30:33.197 23595 23595 W System.err: 	at android.app.Activity.performCreate(Activity.java:8163)
+09-04 12:30:33.197 23595 23595 W System.err: 	at android.app.Activity.performCreate(Activity.java:8130)
+09-04 12:30:33.197 23595 23595 W System.err: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1330)
+09-04 12:30:33.197 23595 23595 W System.err: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3744)
+09-04 12:30:33.197 23595 23595 W System.err: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3938)
+09-04 12:30:33.197 23595 23595 W System.err: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+09-04 12:30:33.197 23595 23595 W System.err: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+09-04 12:30:33.197 23595 23595 W System.err: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+09-04 12:30:33.197 23595 23595 W System.err: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2291)
+09-04 12:30:33.197 23595 23595 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+09-04 12:30:33.197 23595 23595 W System.err: 	at android.os.Looper.loopOnce(Looper.java:210)
+09-04 12:30:33.197 23595 23595 W System.err: 	at android.os.Looper.loop(Looper.java:299)
+09-04 12:30:33.197 23595 23595 W System.err: 	at android.app.ActivityThread.main(ActivityThread.java:8319)
+09-04 12:30:33.197 23595 23595 W System.err: 	at java.lang.reflect.Method.invoke(Native Method)
+09-04 12:30:33.197 23595 23595 W System.err: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:556)
+09-04 12:30:33.197 23595 23595 W System.err: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1038)
+09-04 12:30:33.198 23595 23595 D IS_CTS_MODE: false
+09-04 12:30:33.198 23595 23595 D MULTI_WINDOW_SWITCH_ENABLED: false
+09-04 12:30:33.199 23595 23595 D IS_CTS_MODE: false
+09-04 12:30:33.199 23595 23595 D MULTI_WINDOW_SWITCH_ENABLED: false
+09-04 12:30:33.199 23595 23595 D IS_CTS_MODE: false
+09-04 12:30:33.199 23595 23595 D MULTI_WINDOW_SWITCH_ENABLED: false
+09-04 12:30:33.205 23595 23595 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+09-04 12:30:33.395 23595 23595 I System.out: Aplikasi com.guoshi.httpcanary.premium tidak terdeteksi.
+09-04 12:30:33.395 23595 23595 I System.out: Aplikasi com.guoshi.httpcanary tidak terdeteksi.
+09-04 12:30:33.396 23595 23595 I System.out: Aplikasi com.sniffer tidak terdeteksi.
+09-04 12:30:33.397 23595 23595 I System.out: Aplikasi com.httpcanary.pro tidak terdeteksi.
+09-04 12:30:33.397 23595 23595 I System.out: Aplikasi com.httpcanary.* tidak terdeteksi.
+09-04 12:30:33.398 23595 23595 I System.out: Aplikasi com.*.httpcanary tidak terdeteksi.
+09-04 12:30:33.401 23595 23595 W Glide   : Failed to find GeneratedAppGlideModule. You should include an annotationProcessor compile dependency on com.github.bumptech.glide:compiler in your application and a @GlideModule annotated AppGlideModule implementation or LibraryGlideModules will be silently ignored
+09-04 12:30:33.505 23595 23595 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+09-04 12:30:33.505 23595 23595 D DecorView[]: updateDecorCaptionStatus displayWindowDecor is false
+09-04 12:30:33.522 23595 23595 W Looper  : PerfMonitor looperActivity : package=com.xein.plugin/.activity.SplashActivity time=465ms latency=1756ms running=353ms  procState=-1  historyMsgCount=3 (msgIndex=1 wall=465ms seq=4 running=353ms runnable=17ms io=43ms late=1756ms h=android.app.ActivityThread$H w=159) (msgIndex=2 wall=465ms seq=4 running=353ms runnable=17ms io=43ms late=1756ms h=android.app.ActivityThread$H w=159) (msgIndex=3 wall=1751ms seq=3 running=563ms runnable=21ms io=40ms h=android.app.ActivityThread$H w=110)
+09-04 12:30:33.523 23595 23595 W Looper  : PerfMonitor looperActivity : package=com.xein.plugin/.activity.SplashActivity time=0ms latency=2222ms running=0ms  procState=-1  historyMsgCount=4 (msgIndex=1 wall=465ms seq=4 running=353ms runnable=17ms io=43ms h=android.app.ActivityThread$H w=159) (msgIndex=2 wall=465ms seq=4 running=353ms runnable=17ms io=43ms h=android.app.ActivityThread$H w=159) (msgIndex=3 wall=1751ms seq=3 running=563ms runnable=21ms io=40ms h=android.app.ActivityThread$H w=110) (msgIndex=4 wall=465ms seq=4 running=353ms runnable=17ms io=43ms h=android.app.ActivityThread$H w=159)
+09-04 12:30:33.537 23595 23595 I LogSender:  Binding to log receiver 
+09-04 12:30:33.601 23595 23658 I AdrenoGLES-0: QUALCOMM build                   : 820d4a4028, I5580630f49
+09-04 12:30:33.601 23595 23658 I AdrenoGLES-0: Build Date                       : 11/04/21
+09-04 12:30:33.601 23595 23658 I AdrenoGLES-0: OpenGL ES Shader Compiler Version: EV031.32.02.16
+09-04 12:30:33.601 23595 23658 I AdrenoGLES-0: Local Branch                     : 
+09-04 12:30:33.601 23595 23658 I AdrenoGLES-0: Remote Branch                    : 
+09-04 12:30:33.601 23595 23658 I AdrenoGLES-0: Remote Branch                    : 
+09-04 12:30:33.601 23595 23658 I AdrenoGLES-0: Reconstruct Branch               : 
+09-04 12:30:33.601 23595 23658 I AdrenoGLES-0: Build Config                     : S P 10.0.7 AArch64
+09-04 12:30:33.601 23595 23658 I AdrenoGLES-0: Driver Path                      : /vendor/lib64/egl/libGLESv2_adreno.so
+09-04 12:30:33.609 23595 23658 I AdrenoGLES-0: PFP: 0x016ee190, ME: 0x00000000
+09-04 12:30:33.640 23595 23658 D hw-ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-04 12:30:33.872 23595 23658 E com.xein.plugi: open libmigui.so failed! dlopen - dlopen failed: library "libmigui.so" not found
+09-04 12:30:33.881 23595 23595 W Looper  : PerfMonitor doFrame : time=339ms vsyncFrame=0 latency=31ms procState=-1 historyMsgCount=18 (msgIndex=1 wall=339ms seq=19 running=50ms runnable=10ms io=3ms late=31ms h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver) (msgIndex=2 wall=339ms seq=19 running=50ms runnable=10ms io=3ms late=31ms h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver) (msgIndex=4 wall=339ms seq=19 running=50ms runnable=10ms io=3ms late=31ms h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver)
+09-04 12:30:33.884 23595 23595 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+09-04 12:30:33.899 23595 23595 D DecorView[]: onWindowFocusChanged hasWindowFocus true
+09-04 12:30:33.917 23595 23595 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+09-04 12:30:33.917 23595 23595 D DecorView[]: updateDecorCaptionStatus displayWindowDecor is false
+09-04 12:30:35.286 23629 23629 I Process : Sending signal. PID: 23629 SIG: 9
+09-04 12:30:35.541 23595 23595 I Process : Sending signal. PID: 23595 SIG: 9
